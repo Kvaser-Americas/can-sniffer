@@ -58,35 +58,9 @@ Keep the downloaded file in its original `.tgz` format. If the download button i
 5. Use **Gray missing IDs** and **Missing after** to identify traffic that has stopped arriving.
 6. Enter ID rules in **Live filter command**, then apply them. **Hide all**, **Show all**, and **Reset filters** help manage the display.
 
-## Filter examples
-
-Use `+` to include an ID and `-` to exclude it. Values are hexadecimal. Rules are applied from left to right; a later matching rule overrides an earlier one.
-
-| Command | Effect |
-| --- | --- |
-| `+1F5` | Include standard CAN ID `0x1F5`. |
-| `-42E` | Exclude standard CAN ID `0x42E`. |
-| `+18FEDF55` | Include extended CAN ID `0x18FEDF55`. |
-| `+1F5/7FF` | Include standard ID `0x1F5` using an explicit exact-match mask. |
-| `-500700` | Exclude standard IDs `0x500` through `0x5FF`. |
-
-To show only one standard ID, choose **Hide all**, then enter and apply `+1F5`.
-
 ## Version 1.1.0
 
 The included package documentation lists activity-change highlighting, continuous color decay, activity sensitivity, missing-message detection, a separate **Last RX** column, and the persistent **Show ASCII** option among the changes in this version.
-
-## Limitations and support
-
-This is example software for self-service use. Highlighting helps you inspect raw payload activity; it does not identify a signal's meaning or replace validation of your system. Display filters affect what is shown in the extension.
-
-Where enabled, use this repository's **Issues** tab to report problems or suggest improvements. Include your CanKing version, extension version, and steps to reproduce the problem. A response or fix is not guaranteed. Do not include confidential traffic or customer data in public reports.
-
-For general Kvaser product information, downloads, and support resources, visit [kvaser.com](https://kvaser.com). This does not imply support for this example extension.
-
-## Distribution and licensing
-
-This repository distributes a built CanKing extension package. The supplied package is marked `UNLICENSED` and does not include an open-source license or the original development source project. Public download availability does not itself grant an open-source license. No additional license permissions are granted by this README.
 
 ---
 
